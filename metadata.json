@@ -1,0 +1,6 @@
+{
+  "name": "Portal Desa Kedunggede - Smart Village",
+  "description": "Portal Resmi Layanan Digital Desa Kedunggede, Profil Geografis, Pengelolaan Wilayah RT/RW/Kadus, Surat Digital, Transparansi Keuangan, dan Pengaduan Warga",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
